@@ -15,7 +15,7 @@
   ### Audio:
        - pokusím se nahrávat vlastní
   ### Chystané použité technologie:
-       - Python, php, JavaScript
+       - Godot
        
 
   
