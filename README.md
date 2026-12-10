@@ -13,7 +13,7 @@
 
 
 #### Slime RPG je 2D akční hra, ve které hráč bojuje s nepřáteli, získává XP a vylepšuje se.
-=======
+
 
 ## Rozcestník
 
