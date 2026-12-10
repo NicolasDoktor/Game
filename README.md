@@ -23,12 +23,13 @@
 
 - [02 - Script](02-script)
 
-- [03 - Hra (Godot projekt)](03-hra)
+- [03 - Modely](03-modely)
 
-- *Další složky budou přidány postupně...*
+- [04 - Audio](04-audio)
 
+- [05 - Propagace](05-propagace)
 
-
+- [06 - Hra (Godot projekt)](06-hra)
 
 
 
