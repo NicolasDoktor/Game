@@ -24,9 +24,9 @@
 
 
 
-\- \[01 - Ideový plán](01-ideovy-plan/README.md)
+- \[01 - Ideový plán](01-ideovy-plan/README.md)
 
-\- \[02 - Animace](02-animace.gd)
+- \[02 - Animace](02-animace.gd)
 
-\- \*Další složky budou přidány postupně...\*
+- \*Další složky budou přidány postupně...\*
 
