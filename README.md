@@ -37,5 +37,5 @@
 
 
 
-Stáhni repozitář, v Godotu 4.7 dej Import a vyber `03-hra/project.godot`.
+Stáhni repozitář, v Godotu 4.7 dej Import a vyber `06-hra/project.godot`.
 
