@@ -1,24 +1,32 @@
-\# Slime RPG
+# Slime RPG
 
 
 
-\*\*Autor:\*\* Nicolas Doktor
+**Autor:** Nicolas Doktor
 
-\*\*Rok:\*\* 2026
+**Rok:** 2026
 
-\*\*Škola:\*\* VOŠ, SPŠ a SOŠ Varnsdorf
+**Škola:** VOŠ, SPŠ a SOŠ Varnsdorf
 
-\*\*Licence:\*\* MIT, viz \[LICENSE](LICENSE)
-
-
-
-\## Popis
+**Licence:** MIT, viz [LICENSE](LICENSE)
 
 
 
+
+
+## Rozcestník
+
+
+
+<<<<<<< HEAD
 Slime RPG je 2D akční hra, ve které hráč bojuje s nepřáteli, získává XP a vylepšuje se.
+=======
+- [01 - Ideový plán](01-ideovy-plan/README.md)
+>>>>>>> cc5705e98cbc66fd66ceb7a68c2b74d0ffd3353d
 
+- [02 - Animace](02-animace.gd)
 
+<<<<<<< HEAD
 
 \## Rozcestník
 
@@ -31,6 +39,9 @@ Slime RPG je 2D akční hra, ve které hráč bojuje s nepřáteli, získává X
 \- \[03 - Hra (Godot projekt)](03-hra)
 
 \- \*Další složky budou přidány postupně...\*
+=======
+- *Další složky budou přidány postupně...*
+>>>>>>> cc5705e98cbc66fd66ceb7a68c2b74d0ffd3353d
 
 
 
