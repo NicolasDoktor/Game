@@ -12,12 +12,6 @@
 
 
 
-## Popis
-
-
-
-[Dvě až tři věty o tom, co je Slime RPG: žánr, hlavní postava, o čem hra je.]
-
 
 
 ## Rozcestník
