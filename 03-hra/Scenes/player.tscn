@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://djg6i88yusymc" path="res://Script/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://wrmh5baf24f2" path="res://Assets/Images/Player/Player.png" id="1_v0iea"]
+[ext_resource type="AudioStream" uid="uid://dlv2c1bilemh1" path="res://Assets/Audio/sword.mp3" id="3_6t5aa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
 atlas = ExtResource("1_v0iea")
@@ -226,8 +227,8 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_fkybt")
 }],
-"loop": 1,
-"name": &"Attack_down",
+"loop": 0,
+"name": &"attack_down",
 "speed": 10.0
 }, {
 "frames": [{
@@ -243,8 +244,8 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f1ek2")
 }],
-"loop": 1,
-"name": &"Attack_right",
+"loop": 0,
+"name": &"attack_right",
 "speed": 10.0
 }, {
 "frames": [{
@@ -260,8 +261,8 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ukyrk")
 }],
-"loop": 1,
-"name": &"Attack_up",
+"loop": 0,
+"name": &"attack_up",
 "speed": 10.0
 }, {
 "frames": [{
@@ -278,7 +279,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_qqcod")
 }],
 "loop": 1,
-"name": &"Dying",
+"name": &"dying",
 "speed": 5.0
 }, {
 "frames": [{
@@ -301,7 +302,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_bi64h")
 }],
 "loop": 1,
-"name": &"Idle_down",
+"name": &"idle_down",
 "speed": 5.0
 }, {
 "frames": [{
@@ -324,7 +325,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_83xs0")
 }],
 "loop": 1,
-"name": &"Idle_right",
+"name": &"idle_right",
 "speed": 5.0
 }, {
 "frames": [{
@@ -347,7 +348,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_nv4vc")
 }],
 "loop": 1,
-"name": &"Idle_up",
+"name": &"idle_up",
 "speed": 5.0
 }, {
 "frames": [{
@@ -370,7 +371,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_sweqm")
 }],
 "loop": 1,
-"name": &"Run_down",
+"name": &"run_down",
 "speed": 7.0
 }, {
 "frames": [{
@@ -393,7 +394,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_3vlem")
 }],
 "loop": 1,
-"name": &"Run_right",
+"name": &"run_right",
 "speed": 7.0
 }, {
 "frames": [{
@@ -416,9 +417,12 @@ animations = [{
 "texture": SubResource("AtlasTexture_ie7r7")
 }],
 "loop": 1,
-"name": &"Run_up",
+"name": &"run_up",
 "speed": 7.0
 }]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
+size = Vector2(15, 15)
 
 [node name="Player" type="CharacterBody2D" unique_id=1372846466]
 scale = Vector2(4, 4)
@@ -426,4 +430,20 @@ script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1644607067]
 sprite_frames = SubResource("SpriteFrames_3sy6q")
-animation = &"Run_right"
+animation = &"attack_right"
+frame = 1
+
+[node name="SwingSword" type="AudioStreamPlayer2D" parent="." unique_id=1337495427]
+stream = ExtResource("3_6t5aa")
+volume_db = -11.664
+pitch_scale = 2.97
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=497811395]
+position = Vector2(7.5, -0.5)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1989545788]
+shape = SubResource("RectangleShape2D_3sy6q")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
