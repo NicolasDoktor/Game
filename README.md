@@ -21,7 +21,7 @@
 
 - [01 - Ideový plán](01-ideovy-plan/README.md)
 
-- [02 - Animace](02-animace/02-animace.gd)
+- [02 - Script](02-script)
 
 - [03 - Hra (Godot projekt)](03-hra)
 
