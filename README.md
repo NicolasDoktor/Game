@@ -1,32 +1,32 @@
-\# Slime RPG
+# Slime RPG
 
 
 
-\*\*Autor:\*\* Nicolas Doktor
+**Autor:** Nicolas Doktor
 
-\*\*Rok:\*\* 2026
+**Rok:** 2026
 
-\*\*Škola:\*\* VOŠ, SPŠ a SOŠ Varnsdorf
+**Škola:** VOŠ, SPŠ a SOŠ Varnsdorf
 
-\*\*Licence:\*\* MIT, viz \[LICENSE](LICENSE)
-
-
-
-\## Popis
+**Licence:** MIT, viz [LICENSE](LICENSE)
 
 
 
-\[Dvě až tři věty o tom, co je Slime RPG: žánr, hlavní postava, o čem hra je.]
+## Popis
 
 
 
-\## Rozcestník
+[Dvě až tři věty o tom, co je Slime RPG: žánr, hlavní postava, o čem hra je.]
 
 
 
-- \[01 - Ideový plán](01-ideovy-plan/README.md)
+## Rozcestník
 
-- \[02 - Animace](02-animace.gd)
 
-- \*Další složky budou přidány postupně...\*
+
+- [01 - Ideový plán](01-ideovy-plan/README.md)
+
+- [02 - Animace](02-animace.gd)
+
+- *Další složky budou přidány postupně...*
 
